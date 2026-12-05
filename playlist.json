@@ -1,4 +1,5 @@
 [
+{ "id": "tvvl", "title": "VIEW LYRICS", "meta": "", "genre": "ia-tv", "url": "", "isCredit": true, "openLyrics": true },	
 { "id": "tv1", "title": "Aananda Mazhaiyil Naanilam", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/Aananda-Mazhaiyil-Naanilam.mp3" },
 { "id": "tv2", "title": "Aanma Unavaai", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/Aanma-Unavaai.mp3" },
 { "id": "tv3", "title": "Aayiram Naavu Vendum", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/Aayiram-Naavu-Vendum.mp3" },
@@ -59,6 +60,7 @@
 { "id": "tv58", "title": "Devanbae Thiruvanbae", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/Devanbae-Thiruvanbae.mp3" },
 { "id": "tv59", "title": "En Aanma Unavae", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/En-Aanma-Unavae.mp3" },
 { "id": "tv60", "title": "En Aayan Aesu", "meta": "bibleintamil.com", "genre": "ia-tv", "url": "https://media.menora.in/thiruvirunthu/En-Aayan-Aesu.mp3" },
+{ "id": "tvtk", "title": "Thanks to BIBLEINTAMIL.COM", "meta": "", "genre": "ia-tv", "url": "", "isCredit": true },	
 	
 { "id": "tbvl", "title": "VIEW LYRICS", "meta": "", "genre": "ia-tb", "url": "", "isCredit": true, "openLyrics": true },	
 { "id": "tb1", "title": "Aanandam Ponguthae", "meta": "bibleintamil.com", "genre": "ia-tb", "url": "https://media.menora.in/thirupali/Aanandam-Ponguthae.mp3" },
